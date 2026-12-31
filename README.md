@@ -6,5 +6,5 @@
 
 ### ✨ ¿Qué puedes hacer con Valentina Vega?
 - 🎧 **Notas de Voz Bidireccionales:** Háblale por micrófono en Telegram y ella te escucha y te responde con su propia voz femenina en español.
-- 💬 **10 Mensajes Gratis todos los días** para conocerla.
-- 📸 **Fotos de estilo de vida y diario privado VIP.**
+- 💬 **4 Mensajes Gratis todos los días** para conocerla (VIP desde **$2 USDT** / 7 días o **$5 USDT** / 30 días).
+- 📸 **Fotos de estilo de vida y canal público `@ValentinaVegaDiario`.**
